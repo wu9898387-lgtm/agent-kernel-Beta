@@ -4,7 +4,7 @@
 
 ## 1. 校验与解压
 
-将仓库根目录的 `Agent-Kernel-1.0.1-Clean.zip` 下载至本机，并将 [SHA256SUMS](../SHA256SUMS) 放在同一目录。
+下载源码包和校验清单，放在同一目录。[下载 ZIP](https://github.com/wu9898387-lgtm/agent-kernel-Beta/raw/refs/heads/main/Agent-Kernel-1.0.1-Clean.zip) · [SHA256SUMS](../SHA256SUMS)
 
 ```sh
 sha256sum -c SHA256SUMS

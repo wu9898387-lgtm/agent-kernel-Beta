@@ -15,18 +15,20 @@ Agent Kernel Beta 是 [Agent Kernel](https://github.com/wu9898387-lgtm/agent-ker
 | 发布渠道 | Beta 测试版 |
 | 发行形式 | 可编辑源码 ZIP，非预编译安装程序 |
 | 归档文件 | `Agent-Kernel-1.0.1-Clean.zip` |
-| 归档大小 | 17,972,133 字节（约 17.14 MiB） |
+| 归档大小 | 17,957,152 字节（约 17.13 MiB） |
 | 目标环境 | Linux；原生 Qt 前端依赖本机 Unix Socket |
 | Rust 基线 | 1.75，Edition 2021 |
 | 推荐开发环境 | Nix，或 Python 3.12 + Qt 依赖 + Rust 工具链 |
 
-发行包上传后位于仓库根目录：`Agent-Kernel-1.0.1-Clean.zip`。若根目录尚未出现该文件，则当前源码包尚未完成上传。
+[下载 Agent Kernel 1.0.1 源码包](https://github.com/wu9898387-lgtm/agent-kernel-Beta/raw/refs/heads/main/Agent-Kernel-1.0.1-Clean.zip) · [SHA-256 校验清单](SHA256SUMS)
 
 SHA-256：
 
 ```text
-b46e0dc8dbaf1a0cf7061325ea13822762badac243156146099fe21d3e0f6403
+d4d26fb8ac930f92903800b8faf39265e9d7d6e56ad03d40e2429736ef3d1190
 ```
+
+本次更新重写了桌面玻璃控件的背景取样。详情见[版本说明](docs/RELEASE-NOTES.md)，包括 Qt 在 1 倍与 2 倍显示倍率下的新旧画面对比结果。
 
 ## 核心能力
 

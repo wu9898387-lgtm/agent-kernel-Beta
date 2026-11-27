@@ -1,6 +1,16 @@
 # 测试与问题反馈
 
-本文列出源码包 README 提供的验证入口。它们是建议执行的测试命令，并非本次文档发布已完成的测试结果。应使用隔离的测试工作区，避免真实数据、费用或未授权副作用。
+本次发布已执行的项目及结果见[版本说明](RELEASE-NOTES.md)。以下命令可在解压后的源码目录中复测。涉及写入的用例应使用独立测试工作区。
+
+## 玻璃背景取样
+
+安装包内原生界面的 Python 依赖后，执行以下命令。用例覆盖背景重新绑定、原背景销毁、祖先控件移动和边界裁切，可离屏运行。
+
+```sh
+for scale in 1 2; do
+  QT_QPA_PLATFORM=offscreen QT_SCALE_FACTOR="$scale" python3 -m unittest discover -s tools/tests -p test_native_backdrop_surface.py -v || exit 1
+done
+```
 
 ## 核心、服务与桌面
 

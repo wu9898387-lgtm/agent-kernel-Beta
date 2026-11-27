@@ -8,12 +8,13 @@ PANL 1.0 允许使用、复制、修改、合并、分发、再许可和销售�
 
 当前 1.0.1 源码归档根目录采用 PANL 1.0。Cargo 工作区通过 `license-file = "LICENSE"` 指向该许可文本，三个 Rust crate 通过 `license-file.workspace = true` 继承。Nix 软件包元数据使用自定义许可标识 `PANL-1.0`；包内 README 已同步。
 
+本版本的玻璃控件通过项目内的 `ui/native/backdrop_surface.py` 读取 Qt 背景并向材质层提供纹理。
+
 ## 第三方许可
 
 PANL 1.0 仅适用于项目权利人有权授权的原创部分。第三方组件保留自身授权，不因项目主许可证变更而改变。归档内包括：
 
-- `ui/native/vendor/GPL-3.0.txt`：QCustomGlassFrame 的 GPL-3.0 许可及其完整原文。
-- `ui/native/vendor/liquid_core/LICENSE`：独立第三方许可。
+- `ui/native/vendor/liquid_core/` 随附 rukkiecodes/liquid-glass 的四个 TypeScript 源文件、来源记录和 MIT 许可证。
 - `ui/native/assets/licenses/`：图标及第三方依赖的许可声明。
 
 使用或再分发包含这些组件的组合软件时，应遵守各自适用的条款。对第三方组件的权利不作扩大授权；原生美术来源见包内 ART_REPLACEMENT.md。
