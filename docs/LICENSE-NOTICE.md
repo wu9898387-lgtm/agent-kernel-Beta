@@ -1,17 +1,23 @@
 # 许可范围
 
-本仓库新增原创发布文档采用 [Permissive Attribution and Notice License (PANL) 1.0](../LICENSE)，文本沿用 [Agent-Kernel-Toolbox 的 LICENSE](https://github.com/wu9898387-lgtm/agent-kernel-Toolbox/blob/main/LICENSE)。
+本仓库的项目原创源码及发布文档采用 [Permissive Attribution and Notice License (PANL) 1.0](../LICENSE)，许可证文本与 [Agent-Kernel-Toolbox 的 LICENSE](https://github.com/wu9898387-lgtm/agent-kernel-Toolbox/blob/main/LICENSE) 一致。
 
-PANL 1.0 的主要要求包括保留署名和原许可证、在商业使用或纳入专有/闭源项目之前向许可证指定邮箱发出通知；通知发出后无需等待审批。衍生作品可采用其他许可证，但原有署名和通知义务继续有效。完整英文条款以 LICENSE 为准。
+PANL 1.0 允许使用、复制、修改、合并、分发、再许可和销售。使用时须保留原有署名和完整许可。在商业使用或纳入专有/闭源项目之前，须向许可证指定邮箱发送用途通知；发送后无需等待审批或回复。完整英文条款以 LICENSE 为准。
 
-## 原始发行包
+## 发行包许可
 
-`Agent-Kernel-1.0.1-Clean.zip` 是保留原始字节的归档。其根 LICENSE 为 GNU Affero General Public License version 3；Cargo 工作区声明 `license = "AGPL-3.0-only"`，三个 Rust crate 继承该声明。
+当前 1.0.1 源码归档根目录采用 PANL 1.0。Cargo 工作区通过 `license-file = "LICENSE"` 指向该许可文本，三个 Rust crate 通过 `license-file.workspace = true` 继承。Nix 软件包元数据使用自定义许可标识 `PANL-1.0`；包内 README 已同步。
 
-根目录 PANL 1.0 不自动替换归档内的主许可证、第三方代码、字体或资源许可。使用和再分发归档内容时，仍需遵守各自现有的许可条款。原生美术来源记录在包内 ART_REPLACEMENT.md；第三方授权应核对各自来源及声明。
+## 第三方许可
 
-若项目权利人决定后续 Beta 源码改用 PANL 1.0，应确认对相关原创代码和贡献具备相应授权，保留第三方许可，并同步更新源码根 LICENSE、Cargo 元数据、README、必要的版权声明及新包的校验值。旧归档不因仓库根目录增加许可证而自动变更其许可。
+PANL 1.0 仅适用于项目权利人有权授权的原创部分。第三方组件保留自身授权，不因项目主许可证变更而改变。归档内包括：
 
-当前 PANL 文本沿用 Toolbox 中的 `[YEAR]` 与 `[COPYRIGHT HOLDER / ORGANIZATION]` 占位符；项目权利人应补全实际版权主体和年份。通知地址沿用 Toolbox 原文。
+- `ui/native/vendor/GPL-3.0.txt`：QCustomGlassFrame 的 GPL-3.0 许可及其完整原文。
+- `ui/native/vendor/liquid_core/LICENSE`：独立第三方许可。
+- `ui/native/assets/licenses/`：图标及第三方依赖的许可声明。
+
+使用或再分发包含这些组件的组合软件时，应遵守各自适用的条款。对第三方组件的权利不作扩大授权；原生美术来源见包内 ART_REPLACEMENT.md。
+
+当前 PANL 文本沿用 Toolbox 中的 `[YEAR]` 与 `[COPYRIGHT HOLDER / ORGANIZATION]` 占位符，版权主体及年份仍待项目权利人补全。
 
 [返回项目首页](../README.md)

@@ -11,10 +11,11 @@ Agent Kernel Beta 是 [Agent Kernel](https://github.com/wu9898387-lgtm/agent-ker
 | 项目 | 内容 |
 | --- | --- |
 | 软件版本 | 1.0.1 |
+| 主许可证 | PANL 1.0 |
 | 发布渠道 | Beta 测试版 |
 | 发行形式 | 可编辑源码 ZIP，非预编译安装程序 |
 | 归档文件 | `Agent-Kernel-1.0.1-Clean.zip` |
-| 归档大小 | 17,982,284 字节（约 17.15 MiB） |
+| 归档大小 | 17,972,133 字节（约 17.14 MiB） |
 | 目标环境 | Linux；原生 Qt 前端依赖本机 Unix Socket |
 | Rust 基线 | 1.75，Edition 2021 |
 | 推荐开发环境 | Nix，或 Python 3.12 + Qt 依赖 + Rust 工具链 |
@@ -24,7 +25,7 @@ Agent Kernel Beta 是 [Agent Kernel](https://github.com/wu9898387-lgtm/agent-ker
 SHA-256：
 
 ```text
-9a75a6e602021cb524b3f90bcac49768d112d486627886a480e24c89cef24ea6
+b46e0dc8dbaf1a0cf7061325ea13822762badac243156146099fe21d3e0f6403
 ```
 
 ## 核心能力
@@ -58,8 +59,8 @@ python3 ui/native/launch.py --service "$PWD/target/release/agent-kernel-service"
 | [工作区与 MCP](docs/WORKSPACE-MCP.md) | 外部工具连接、AI 客户端配置、回执核对 |
 | [1.0.1 版本说明](docs/RELEASE-NOTES.md) | 当前版本变化及测试边界 |
 | [测试与问题反馈](docs/TESTING.md) | 回归验证、异常恢复和问题报告 |
-| [许可范围](docs/LICENSE-NOTICE.md) | PANL 1.0 与原始发行包的许可区别 |
-| [SHA256SUMS](SHA256SUMS) | 原始压缩包校验值 |
+| [许可范围](docs/LICENSE-NOTICE.md) | PANL 1.0 与第三方许可边界 |
+| [SHA256SUMS](SHA256SUMS) | 当前压缩包校验值 |
 
 完整的功能细节、容量限制、R3–R10 变更、原生美术来源及工作区操作提示词均随 ZIP 内的 `README.md`、`ART_REPLACEMENT.md` 和 `prompts/agent-kernel-workspace.zh-CN.md` 提供。
 
@@ -69,11 +70,11 @@ python3 ui/native/launch.py --service "$PWD/target/release/agent-kernel-service"
 
 ## 许可证
 
-本测试仓库新增的原创发布文档采用与 [Agent-Kernel-Toolbox](https://github.com/wu9898387-lgtm/agent-kernel-Toolbox) 相同的 [**Permissive Attribution and Notice License (PANL) 1.0**](LICENSE)。
+本测试仓库的原创源码及发布文档采用与 [Agent-Kernel-Toolbox](https://github.com/wu9898387-lgtm/agent-kernel-Toolbox) 相同的 [**Permissive Attribution and Notice License (PANL) 1.0**](LICENSE)。
 
 PANL 1.0 允许使用、修改、分发、商业使用和闭源衍生作品，要求保留原有署名及许可证；商业使用或纳入专有/闭源项目之前须向 `LICENSE` 指定的邮箱发送用途通知。发送后无需等待批准或回复。完整条款以英文原文为准。
 
-**原始 1.0.1 ZIP 内的主许可证仍为 AGPL-3.0-only**，其 Cargo 元数据和第三方代码、字体、美术资源的既有许可均保持原样。本仓库新增的 PANL 文本不会自动替换压缩包内的许可，也不授予超出既有许可的权利。若后续版本拟统一采用 PANL，须先确认相关授权并同步更新源码包、元数据与版权声明。参阅[许可范围](docs/LICENSE-NOTICE.md)。
+当前 1.0.1 发行包的根 LICENSE、Cargo 工作区及各 crate 的许可元数据、Nix 软件包许可元数据均已同步。PANL 1.0 适用于项目原创部分；第三方代码、字体和美术资源仍遵循各自许可，详见[许可范围](docs/LICENSE-NOTICE.md)。
 
 ## 关联项目
 

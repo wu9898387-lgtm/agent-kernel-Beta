@@ -25,6 +25,12 @@ target/release/agent-kernel-cli --version
 python3 ui/native/launch.py --service "$PWD/target/release/agent-kernel-service"
 ```
 
+自定义 PANL 1.0 在 `native-result-consumer` 的 Nix 元数据中保守标记为 `free = false`（不代表已经获得开源认证）。若直接构建该包且接受许可证，可使用：
+
+```sh
+NIXPKGS_ALLOW_UNFREE=1 nix build --impure .#native-result-consumer
+```
+
 ## 3. 非 Nix 环境
 
 准备 Rust 1.75 或兼容版本、C 链接器、Python 3.12、venv 及 Qt 所需系统库。实际 Python 依赖以包内 `ui/native/requirements.txt` 为准，其中包括 PySide6-Essentials 6.10.2、shiboken6 6.10.2、pyte、wcwidth 和 MCP。
